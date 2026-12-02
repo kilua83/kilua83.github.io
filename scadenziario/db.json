@@ -209,16 +209,6 @@
     "remaining": null
   },
   {
-    "id": "palzio",
-    "username": "palzio",
-    "plan": "5 mese ",
-    "expireDate": "2026-04-24T00:00:00.000",
-    "notes": "palumbo zio",
-    "credits": null,
-    "dueAmount": null,
-    "remaining": null
-  },
-  {
     "id": "palzio2",
     "username": "palzio2",
     "plan": "5 mese",
