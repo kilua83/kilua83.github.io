@@ -36,11 +36,12 @@
     "id": "framarcar",
     "username": "framarcar",
     "plan": "50 semestre",
-    "expireDate": "2026-12-14T00:00:00.000",
+    "expireDate": "2027-06-14T00:00",
     "notes": "framarcar francesco orazio",
-    "credits": null,
-    "dueAmount": null,
-    "remaining": null
+    "credits": "",
+    "dueAmount": "",
+    "remaining": null,
+    "group": "slate"
   },
   {
     "id": "framarcnip",
