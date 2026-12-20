@@ -204,11 +204,12 @@
     "id": "men2",
     "username": "men2",
     "plan": "5 mese",
-    "expireDate": "2026-09-07T00:00:00.000",
-    "notes": null,
-    "credits": null,
-    "dueAmount": null,
-    "remaining": null
+    "expireDate": "2027-01-07T00:00",
+    "notes": "",
+    "credits": "",
+    "dueAmount": "",
+    "remaining": null,
+    "group": "green"
   },
   {
     "id": "palzio2",
