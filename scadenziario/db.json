@@ -182,12 +182,13 @@
   {
     "id": "maremoto1",
     "username": "maremoto1",
-    "plan": "5 mese",
-    "expireDate": "2026-09-17T00:00:00.000",
-    "notes": null,
-    "credits": null,
-    "dueAmount": null,
-    "remaining": null
+    "plan": "7.5 mese",
+    "expireDate": "2026-09-17T00:00",
+    "notes": "",
+    "credits": "",
+    "dueAmount": "",
+    "remaining": null,
+    "group": "green"
   },
   {
     "id": "menzio",
