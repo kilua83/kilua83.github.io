@@ -401,5 +401,16 @@
     "dueAmount": "",
     "remaining": null,
     "group": "silver"
+  },
+  {
+    "id": "1798204162472",
+    "username": "palzio",
+    "plan": "7.5 mese",
+    "expireDate": "2027-04-25T00:00",
+    "notes": "",
+    "credits": "",
+    "dueAmount": "",
+    "remaining": null,
+    "group": "green"
   }
 ]
